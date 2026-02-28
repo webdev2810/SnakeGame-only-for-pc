@@ -1,0 +1,156 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.body{
+    background: url("../bg.jpg");
+    min-height: 100vh;
+    background-size: 100vw 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#scoreBox{
+    position: absolute;
+    top: 9px;
+    right: 200px;
+    font-size: 39px;
+    font-weight: bold;
+}
+#hiscoreBox{
+    position: absolute;
+    top: 59px;
+    right: 160px;
+    font-size: 39px;
+    font-weight: bold;
+}
+#board{
+    background:linear-gradient(rgb(149, 238, 149), rgb(232, 232, 89));
+    width: 84vmin;
+    height: 85vmin;
+    border: 2px solid black;
+    display: grid;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-columns: repeat(20, 1fr);
+}
+.head{
+    background: linear-gradient(red, yellow);
+    border: 2px solid purple;
+    transform: scale(1.02);
+    border-radius: 8px;
+}
+.snake{
+    background-color: purple;
+    border: .25vmin solid white;
+    border-radius: 12px;
+}
+.food{
+    background: linear-gradient(red, purple);
+    border: .25vmin solid black;
+    border-radius: 8px;
+}
+.body img{
+    display: none;
+}
+/*CSS for small  screen*/
+@media only screen and (max-width: 600px) {
+.body{
+    margin-top: -10px;
+    display: flex;
+    background-repeat: no-repeat;
+    background-color: greenyellow;
+    background-size: 100vw 30vh;
+}    
+#nagin{
+    position: absolute;
+    background:linear-gradient(red, yellow);
+    margin-top: 40px;
+    margin-left: 140px;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: 900;
+}
+#scoreBox{
+    position: absolute;
+    top: 90px;
+    left: 50px;
+    text-decoration: underline;
+    font-size: 35px;
+    font-weight: bold;
+}
+#hiscoreBox{
+    position: absolute;
+    top: 130px;
+    left: 50px;
+    text-decoration: underline;
+    font-size: 30px;
+    font-weight: bold;
+}
+#board{
+    position: absolute;
+    background:linear-gradient(rgb(149, 238, 149), rgb(232, 232, 89));
+    width: 99vmin;
+    height: 85vmin;
+    margin-top: 70px;
+    border: 2px solid black;
+    display: grid;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-columns: repeat(20, 1fr);
+}
+
+.up {
+    position: absolute;
+    margin-top: 450px;
+    margin-left: 0px;
+    width: 30px;
+    height: 25px;
+    font-size: 30px;
+    background: linear-gradient(red, orange);
+}
+.up p{
+    position: absolute;
+    margin-top: -15px;
+    margin-left: 0px;
+}
+.down {
+    position: relative;
+    margin-top: 550px;
+    width: 30px;
+    height: 25px;
+    font-size: 30px;
+    background: linear-gradient(red, orange);
+}
+.down p{
+    position: absolute;
+    margin-top: -25px;
+    margin-left: 0px;
+}
+.right {
+    position: relative;
+    margin-top: 500px;
+    width: 25px;
+    height: 30px;
+    font-size: 30px;
+    background: linear-gradient(red, orange);
+}
+.right p{
+    position: absolute;
+    margin-top: -20px;
+    margin-left: 4px;
+}
+.left {
+    position: relative;
+    margin-top: 500px;
+    width: 25px;
+    height: 30px;
+    font-size: 30px;
+    background: linear-gradient(red, orange);
+}
+.left p{
+    position: absolute;
+    margin-top: -20px;
+    margin-left: 2px;
+}
+}
